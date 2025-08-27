@@ -1,6 +1,10 @@
-*.csv
+# Ignore large files
 *.zip
+*.csv
 *.mp4
+
+# Python cache
 __pycache__/
-*.pkl
-*.h5
+
+# Environment files
+.env
