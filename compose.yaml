@@ -1,0 +1,5 @@
+ build:
+      context: ./project3
+    container_name: project3_container
+    ports:
+      - "8503:8501"
