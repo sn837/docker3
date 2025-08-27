@@ -1,0 +1,6 @@
+*.csv
+*.zip
+*.mp4
+__pycache__/
+*.pkl
+*.h5
